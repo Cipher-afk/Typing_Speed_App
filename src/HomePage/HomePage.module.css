@@ -1,0 +1,153 @@
+@font-face {
+    font-family: "Sora";
+    src: url("src/assets/fonts/Sora/Sora-VariableFont_wght.ttf");
+}
+
+
+.statsBar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.stats{
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    align-items: center;
+}
+
+.statsContainer{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+span{
+    color: #ffffffb5;
+    margin: 0;
+    padding: 0;
+    scale: 1.3;
+    transform: translateY(-10%);
+    font-weight: 200;
+
+}
+
+.seperator{
+    margin: 0;
+    padding: 0;
+    scale: 2;
+    transform: translateY(-10%);
+    font-weight: 200;
+    color: #ffffff63;
+}
+
+.stats .title{
+    font-weight: 400;
+    color: #ffffffbd;
+    font-size: 14px;
+}
+
+.selection{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+
+.difficulty{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 13px;
+}
+
+.difficulty>p{
+    font-weight: 400;
+    color: #ffffffbd;
+    font-size: 13px;
+}
+
+.btnContainer{
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+}
+
+.btn{
+    background-color: transparent;
+    color: white;
+    width: fit-content;
+    border-radius: 5px;
+    border: 1px solid white;
+    padding: 6px;
+    height: fit-content;
+
+}
+
+.activeBtn{
+    composes: btn;
+    border: 1px solid rgba(38, 38, 226, 0.753);
+    color: rgba(38, 38, 226, 0.753);
+}
+
+hr{
+    opacity: 0.4;
+    margin: 0;
+}
+
+.text{
+    color: #ffffff8c;
+    font-size: 39px;
+    font-weight: 300;
+    text-size-adjust: 100%;
+}
+
+.restartBtn{
+    display: flex;
+    flex-direction: row;
+    background-color: #80808057;
+    color: white;
+    padding: 13px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 16px;
+    outline: none;
+    border: none;
+    align-items: center;
+    /* width: 138px; */
+    /* justify-content: space-between; */
+    gap: 12px;
+    margin: 0 auto;
+    margin-top: 23px;
+} 
+
+.textarea{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    font-size: 39px;
+    transform: translate(-2px,-3px);
+    font-weight: 300;
+    background-color: transparent;
+    color: #ffffff47;
+    /* line-height: 1; */
+    /* word-spacing: -11px; */
+    font-family: 'Sora';
+    border: none;
+    outline: none;
+}
+
+.textCorrect{
+    composes: text;
+    color: green;
+}
+
+.textWrong{
+    composes:text;
+    color: red;
+}
+

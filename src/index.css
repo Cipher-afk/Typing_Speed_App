@@ -1,0 +1,11 @@
+@font-face {
+    font-family: "Sora";
+    src: url("src/assets/fonts/Sora/Sora-VariableFont_wght.ttf");
+}
+body{
+    background-color: black;
+    font-family: 'Sora';
+    padding: 16px;
+    padding-right: 50px;
+    padding-left: 50px;
+}

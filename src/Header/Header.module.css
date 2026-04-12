@@ -1,0 +1,34 @@
+
+
+.header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.personalBest{
+    display: flex;
+    flex-direction: row;
+    color: white;
+    gap: 6px;
+}
+
+.personalBest img{
+    width: 23px;
+}
+
+.paragraphs > p{
+    display: inline;
+}
+
+.personal{
+    font-weight: 400;
+    color: #ffffffbd;
+}
+
+.wpm{
+    font-weight: 400;
+    color: white;
+}
