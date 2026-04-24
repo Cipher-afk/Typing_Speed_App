@@ -103,7 +103,9 @@ hr{
     font-size: 39px;
     font-weight: 300;
     text-size-adjust: 100%;
+    position: relative;
 }
+
 
 .restartBtn{
     display: flex;
@@ -133,12 +135,13 @@ hr{
     transform: translate(-2px,-3px);
     font-weight: 300;
     background-color: transparent;
-    color: #ffffff47;
+    color: transparent;
     /* line-height: 1; */
     /* word-spacing: -11px; */
     font-family: 'Sora';
     border: none;
     outline: none;
+    z-index: 0;
 }
 
 .textCorrect{
@@ -149,5 +152,55 @@ hr{
 .textWrong{
     composes:text;
     color: red;
+    text-decoration: underline;
 }
 
+.modal{
+    position: fixed;
+    /* inset: 0; */
+    backdrop-filter: blur(5px);
+    top: 133px;
+    bottom: 142px;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.modal>button{
+    color: white;
+    width: fit-content;
+    background-color: hsl(210deg 100% 51.33%);
+    padding: 13px;
+    font-size: 15px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    font-weight: 600;
+    text-align: center;
+
+}
+
+.modal>p{
+    color: white;
+
+}
+
+.blinker{
+    display: block;
+    animation: blink 0.8s step-end infinite;
+}
+
+.blinkerVanish{
+    composes:blinker;
+    display: none;
+}
+
+
+@keyframes blink {
+    50% {opacity: 0;}
+}

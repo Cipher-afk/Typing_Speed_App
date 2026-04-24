@@ -2,6 +2,12 @@
     font-family: "Sora";
     src: url("src/assets/fonts/Sora/Sora-VariableFont_wght.ttf");
 }
+
+*{
+    box-sizing: border-box;
+}
+
+
 body{
     background-color: black;
     font-family: 'Sora';
